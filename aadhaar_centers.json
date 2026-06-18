@@ -1,0 +1,2312 @@
+[
+  {
+    "id": "ts-adilabad-001",
+    "name": "Aadhaar Seva Kendra - Adilabad HQ",
+    "district": "Adilabad",
+    "address": "District headquarters, Adilabad, Telangana",
+    "lat": 19.545304,
+    "lng": 78.573776,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-adilabad-002",
+    "name": "Aadhaar Enrollment Centre - Adilabad North",
+    "district": "Adilabad",
+    "address": "District service point North, Adilabad, Telangana",
+    "lat": 19.545304,
+    "lng": 78.670475,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-adilabad-003",
+    "name": "Aadhaar Enrollment Centre - Adilabad East",
+    "district": "Adilabad",
+    "address": "District service point East, Adilabad, Telangana",
+    "lat": 19.634632,
+    "lng": 78.573776,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-adilabad-004",
+    "name": "Aadhaar Enrollment Centre - Adilabad West",
+    "district": "Adilabad",
+    "address": "District service point West, Adilabad, Telangana",
+    "lat": 19.545304,
+    "lng": 78.477076,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-adilabad-005",
+    "name": "Aadhaar Enrollment Centre - Adilabad South",
+    "district": "Adilabad",
+    "address": "District service point South, Adilabad, Telangana",
+    "lat": 19.455976,
+    "lng": 78.573776,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-adilabad-006",
+    "name": "Aadhaar Enrollment Centre - Adilabad North East",
+    "district": "Adilabad",
+    "address": "District service point North East, Adilabad, Telangana",
+    "lat": 19.6123,
+    "lng": 78.6463,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-adilabad-007",
+    "name": "Aadhaar Enrollment Centre - Adilabad South West",
+    "district": "Adilabad",
+    "address": "District service point South West, Adilabad, Telangana",
+    "lat": 19.478308,
+    "lng": 78.501251,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-bhadradri-kothagudem-001",
+    "name": "Aadhaar Seva Kendra - Bhadradri Kothagudem HQ",
+    "district": "Bhadradri Kothagudem",
+    "address": "District headquarters, Bhadradri Kothagudem, Telangana",
+    "lat": 17.645849,
+    "lng": 80.780774,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-bhadradri-kothagudem-002",
+    "name": "Aadhaar Enrollment Centre - Bhadradri Kothagudem North",
+    "district": "Bhadradri Kothagudem",
+    "address": "District service point North, Bhadradri Kothagudem, Telangana",
+    "lat": 17.637445,
+    "lng": 80.874343,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-bhadradri-kothagudem-003",
+    "name": "Aadhaar Enrollment Centre - Bhadradri Kothagudem East",
+    "district": "Bhadradri Kothagudem",
+    "address": "District service point East, Bhadradri Kothagudem, Telangana",
+    "lat": 17.772079,
+    "lng": 80.780774,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-bhadradri-kothagudem-004",
+    "name": "Aadhaar Enrollment Centre - Bhadradri Kothagudem West",
+    "district": "Bhadradri Kothagudem",
+    "address": "District service point West, Bhadradri Kothagudem, Telangana",
+    "lat": 17.645849,
+    "lng": 80.646286,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-bhadradri-kothagudem-005",
+    "name": "Aadhaar Enrollment Centre - Bhadradri Kothagudem South",
+    "district": "Bhadradri Kothagudem",
+    "address": "District service point South, Bhadradri Kothagudem, Telangana",
+    "lat": 17.519619,
+    "lng": 80.780774,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-bhadradri-kothagudem-006",
+    "name": "Aadhaar Enrollment Centre - Bhadradri Kothagudem North East",
+    "district": "Bhadradri Kothagudem",
+    "address": "District service point North East, Bhadradri Kothagudem, Telangana",
+    "lat": 17.740521,
+    "lng": 80.881639,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-bhadradri-kothagudem-007",
+    "name": "Aadhaar Enrollment Centre - Bhadradri Kothagudem South West",
+    "district": "Bhadradri Kothagudem",
+    "address": "District service point South West, Bhadradri Kothagudem, Telangana",
+    "lat": 17.551177,
+    "lng": 80.679908,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-hanumakonda-001",
+    "name": "Aadhaar Seva Kendra - Hanumakonda HQ",
+    "district": "Hanumakonda",
+    "address": "District headquarters, Hanumakonda, Telangana",
+    "lat": 18.012949,
+    "lng": 79.501684,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-hanumakonda-002",
+    "name": "Aadhaar Enrollment Centre - Hanumakonda North",
+    "district": "Hanumakonda",
+    "address": "District service point North, Hanumakonda, Telangana",
+    "lat": 18.012949,
+    "lng": 79.554844,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-hanumakonda-003",
+    "name": "Aadhaar Enrollment Centre - Hanumakonda East",
+    "district": "Hanumakonda",
+    "address": "District service point East, Hanumakonda, Telangana",
+    "lat": 18.070698,
+    "lng": 79.501684,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-hanumakonda-004",
+    "name": "Aadhaar Enrollment Centre - Hanumakonda West",
+    "district": "Hanumakonda",
+    "address": "District service point West, Hanumakonda, Telangana",
+    "lat": 18.012949,
+    "lng": 79.448524,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-hanumakonda-005",
+    "name": "Aadhaar Enrollment Centre - Hanumakonda South",
+    "district": "Hanumakonda",
+    "address": "District service point South, Hanumakonda, Telangana",
+    "lat": 17.955201,
+    "lng": 79.501684,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-hanumakonda-006",
+    "name": "Aadhaar Enrollment Centre - Hanumakonda North East",
+    "district": "Hanumakonda",
+    "address": "District service point North East, Hanumakonda, Telangana",
+    "lat": 18.056261,
+    "lng": 79.541554,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-hanumakonda-007",
+    "name": "Aadhaar Enrollment Centre - Hanumakonda South West",
+    "district": "Hanumakonda",
+    "address": "District service point South West, Hanumakonda, Telangana",
+    "lat": 17.969638,
+    "lng": 79.461814,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-hyderabad-001",
+    "name": "Aadhaar Seva Kendra - Hyderabad HQ",
+    "district": "Hyderabad",
+    "address": "District headquarters, Hyderabad, Telangana",
+    "lat": 17.394814,
+    "lng": 78.465064,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-hyderabad-002",
+    "name": "Aadhaar Enrollment Centre - Hyderabad North",
+    "district": "Hyderabad",
+    "address": "District service point North, Hyderabad, Telangana",
+    "lat": 17.394814,
+    "lng": 78.486838,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-hyderabad-003",
+    "name": "Aadhaar Enrollment Centre - Hyderabad East",
+    "district": "Hyderabad",
+    "address": "District service point East, Hyderabad, Telangana",
+    "lat": 17.417074,
+    "lng": 78.465064,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-hyderabad-004",
+    "name": "Aadhaar Enrollment Centre - Hyderabad West",
+    "district": "Hyderabad",
+    "address": "District service point West, Hyderabad, Telangana",
+    "lat": 17.394814,
+    "lng": 78.44329,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-hyderabad-005",
+    "name": "Aadhaar Enrollment Centre - Hyderabad South",
+    "district": "Hyderabad",
+    "address": "District service point South, Hyderabad, Telangana",
+    "lat": 17.372554,
+    "lng": 78.465064,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-hyderabad-006",
+    "name": "Aadhaar Enrollment Centre - Hyderabad North East",
+    "district": "Hyderabad",
+    "address": "District service point North East, Hyderabad, Telangana",
+    "lat": 17.411509,
+    "lng": 78.481394,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-hyderabad-007",
+    "name": "Aadhaar Enrollment Centre - Hyderabad South West",
+    "district": "Hyderabad",
+    "address": "District service point South West, Hyderabad, Telangana",
+    "lat": 17.378119,
+    "lng": 78.448733,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jagtial-001",
+    "name": "Aadhaar Seva Kendra - Jagtial HQ",
+    "district": "Jagtial",
+    "address": "District headquarters, Jagtial, Telangana",
+    "lat": 18.829978,
+    "lng": 78.860212,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-jagtial-002",
+    "name": "Aadhaar Enrollment Centre - Jagtial North",
+    "district": "Jagtial",
+    "address": "District service point North, Jagtial, Telangana",
+    "lat": 18.829978,
+    "lng": 78.954712,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jagtial-003",
+    "name": "Aadhaar Enrollment Centre - Jagtial East",
+    "district": "Jagtial",
+    "address": "District service point East, Jagtial, Telangana",
+    "lat": 18.893303,
+    "lng": 78.860212,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jagtial-004",
+    "name": "Aadhaar Enrollment Centre - Jagtial West",
+    "district": "Jagtial",
+    "address": "District service point West, Jagtial, Telangana",
+    "lat": 18.829978,
+    "lng": 78.765712,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jagtial-005",
+    "name": "Aadhaar Enrollment Centre - Jagtial South",
+    "district": "Jagtial",
+    "address": "District service point South, Jagtial, Telangana",
+    "lat": 18.766653,
+    "lng": 78.860212,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jagtial-006",
+    "name": "Aadhaar Enrollment Centre - Jagtial North East",
+    "district": "Jagtial",
+    "address": "District service point North East, Jagtial, Telangana",
+    "lat": 18.877472,
+    "lng": 78.931087,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jagtial-007",
+    "name": "Aadhaar Enrollment Centre - Jagtial South West",
+    "district": "Jagtial",
+    "address": "District service point South West, Jagtial, Telangana",
+    "lat": 18.782485,
+    "lng": 78.789337,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jangaon-001",
+    "name": "Aadhaar Seva Kendra - Jangaon HQ",
+    "district": "Jangaon",
+    "address": "District headquarters, Jangaon, Telangana",
+    "lat": 17.720268,
+    "lng": 79.23915,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-jangaon-002",
+    "name": "Aadhaar Enrollment Centre - Jangaon North",
+    "district": "Jangaon",
+    "address": "District service point North, Jangaon, Telangana",
+    "lat": 17.720268,
+    "lng": 79.322819,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jangaon-003",
+    "name": "Aadhaar Enrollment Centre - Jangaon East",
+    "district": "Jangaon",
+    "address": "District service point East, Jangaon, Telangana",
+    "lat": 17.786366,
+    "lng": 79.23915,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jangaon-004",
+    "name": "Aadhaar Enrollment Centre - Jangaon West",
+    "district": "Jangaon",
+    "address": "District service point West, Jangaon, Telangana",
+    "lat": 17.720268,
+    "lng": 79.155481,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jangaon-005",
+    "name": "Aadhaar Enrollment Centre - Jangaon South",
+    "district": "Jangaon",
+    "address": "District service point South, Jangaon, Telangana",
+    "lat": 17.65417,
+    "lng": 79.23915,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jangaon-006",
+    "name": "Aadhaar Enrollment Centre - Jangaon North East",
+    "district": "Jangaon",
+    "address": "District service point North East, Jangaon, Telangana",
+    "lat": 17.769841,
+    "lng": 79.301902,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jangaon-007",
+    "name": "Aadhaar Enrollment Centre - Jangaon South West",
+    "district": "Jangaon",
+    "address": "District service point South West, Jangaon, Telangana",
+    "lat": 17.670694,
+    "lng": 79.176399,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jayashankar-bhupalpally-001",
+    "name": "Aadhaar Seva Kendra - Jayashankar Bhupalpally HQ",
+    "district": "Jayashankar Bhupalpally",
+    "address": "District headquarters, Jayashankar Bhupalpally, Telangana",
+    "lat": 18.500806,
+    "lng": 79.905116,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-jayashankar-bhupalpally-002",
+    "name": "Aadhaar Enrollment Centre - Jayashankar Bhupalpally North",
+    "district": "Jayashankar Bhupalpally",
+    "address": "District service point North, Jayashankar Bhupalpally, Telangana",
+    "lat": 18.500806,
+    "lng": 79.999119,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jayashankar-bhupalpally-003",
+    "name": "Aadhaar Enrollment Centre - Jayashankar Bhupalpally East",
+    "district": "Jayashankar Bhupalpally",
+    "address": "District service point East, Jayashankar Bhupalpally, Telangana",
+    "lat": 18.589546,
+    "lng": 79.905116,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jayashankar-bhupalpally-004",
+    "name": "Aadhaar Enrollment Centre - Jayashankar Bhupalpally West",
+    "district": "Jayashankar Bhupalpally",
+    "address": "District service point West, Jayashankar Bhupalpally, Telangana",
+    "lat": 18.500806,
+    "lng": 79.811113,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jayashankar-bhupalpally-005",
+    "name": "Aadhaar Enrollment Centre - Jayashankar Bhupalpally South",
+    "district": "Jayashankar Bhupalpally",
+    "address": "District service point South, Jayashankar Bhupalpally, Telangana",
+    "lat": 18.412066,
+    "lng": 79.905116,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jayashankar-bhupalpally-006",
+    "name": "Aadhaar Enrollment Centre - Jayashankar Bhupalpally North East",
+    "district": "Jayashankar Bhupalpally",
+    "address": "District service point North East, Jayashankar Bhupalpally, Telangana",
+    "lat": 18.567361,
+    "lng": 79.975618,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jayashankar-bhupalpally-007",
+    "name": "Aadhaar Enrollment Centre - Jayashankar Bhupalpally South West",
+    "district": "Jayashankar Bhupalpally",
+    "address": "District service point South West, Jayashankar Bhupalpally, Telangana",
+    "lat": 18.434251,
+    "lng": 79.834613,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jogulamba-gadwal-001",
+    "name": "Aadhaar Seva Kendra - Jogulamba Gadwal HQ",
+    "district": "Jogulamba Gadwal",
+    "address": "District headquarters, Jogulamba Gadwal, Telangana",
+    "lat": 16.06699,
+    "lng": 77.806678,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-jogulamba-gadwal-002",
+    "name": "Aadhaar Enrollment Centre - Jogulamba Gadwal North",
+    "district": "Jogulamba Gadwal",
+    "address": "District service point North, Jogulamba Gadwal, Telangana",
+    "lat": 16.06699,
+    "lng": 77.898776,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jogulamba-gadwal-003",
+    "name": "Aadhaar Enrollment Centre - Jogulamba Gadwal East",
+    "district": "Jogulamba Gadwal",
+    "address": "District service point East, Jogulamba Gadwal, Telangana",
+    "lat": 16.130343,
+    "lng": 77.806678,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jogulamba-gadwal-004",
+    "name": "Aadhaar Enrollment Centre - Jogulamba Gadwal West",
+    "district": "Jogulamba Gadwal",
+    "address": "District service point West, Jogulamba Gadwal, Telangana",
+    "lat": 16.06699,
+    "lng": 77.714581,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jogulamba-gadwal-005",
+    "name": "Aadhaar Enrollment Centre - Jogulamba Gadwal South",
+    "district": "Jogulamba Gadwal",
+    "address": "District service point South, Jogulamba Gadwal, Telangana",
+    "lat": 16.003636,
+    "lng": 77.806678,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jogulamba-gadwal-006",
+    "name": "Aadhaar Enrollment Centre - Jogulamba Gadwal North East",
+    "district": "Jogulamba Gadwal",
+    "address": "District service point North East, Jogulamba Gadwal, Telangana",
+    "lat": 16.114505,
+    "lng": 77.875751,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-jogulamba-gadwal-007",
+    "name": "Aadhaar Enrollment Centre - Jogulamba Gadwal South West",
+    "district": "Jogulamba Gadwal",
+    "address": "District service point South West, Jogulamba Gadwal, Telangana",
+    "lat": 16.019475,
+    "lng": 77.737605,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-kamareddy-001",
+    "name": "Aadhaar Seva Kendra - Kamareddy HQ",
+    "district": "Kamareddy",
+    "address": "District headquarters, Kamareddy, Telangana",
+    "lat": 18.278639,
+    "lng": 78.053523,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-kamareddy-002",
+    "name": "Aadhaar Enrollment Centre - Kamareddy North",
+    "district": "Kamareddy",
+    "address": "District service point North, Kamareddy, Telangana",
+    "lat": 18.278639,
+    "lng": 78.179436,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-kamareddy-003",
+    "name": "Aadhaar Enrollment Centre - Kamareddy East",
+    "district": "Kamareddy",
+    "address": "District service point East, Kamareddy, Telangana",
+    "lat": 18.338269,
+    "lng": 78.053523,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-kamareddy-004",
+    "name": "Aadhaar Enrollment Centre - Kamareddy West",
+    "district": "Kamareddy",
+    "address": "District service point West, Kamareddy, Telangana",
+    "lat": 18.278639,
+    "lng": 77.927609,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-kamareddy-005",
+    "name": "Aadhaar Enrollment Centre - Kamareddy South",
+    "district": "Kamareddy",
+    "address": "District service point South, Kamareddy, Telangana",
+    "lat": 18.21901,
+    "lng": 78.053523,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-kamareddy-006",
+    "name": "Aadhaar Enrollment Centre - Kamareddy North East",
+    "district": "Kamareddy",
+    "address": "District service point North East, Kamareddy, Telangana",
+    "lat": 18.323362,
+    "lng": 78.147958,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-kamareddy-007",
+    "name": "Aadhaar Enrollment Centre - Kamareddy South West",
+    "district": "Kamareddy",
+    "address": "District service point South West, Kamareddy, Telangana",
+    "lat": 18.233917,
+    "lng": 77.959087,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-karimnagar-001",
+    "name": "Aadhaar Seva Kendra - Karimnagar HQ",
+    "district": "Karimnagar",
+    "address": "District headquarters, Karimnagar, Telangana",
+    "lat": 18.396675,
+    "lng": 79.177317,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-karimnagar-002",
+    "name": "Aadhaar Enrollment Centre - Karimnagar North",
+    "district": "Karimnagar",
+    "address": "District service point North, Karimnagar, Telangana",
+    "lat": 18.396675,
+    "lng": 79.256273,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-karimnagar-003",
+    "name": "Aadhaar Enrollment Centre - Karimnagar East",
+    "district": "Karimnagar",
+    "address": "District service point East, Karimnagar, Telangana",
+    "lat": 18.462473,
+    "lng": 79.177317,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-karimnagar-004",
+    "name": "Aadhaar Enrollment Centre - Karimnagar West",
+    "district": "Karimnagar",
+    "address": "District service point West, Karimnagar, Telangana",
+    "lat": 18.396675,
+    "lng": 79.098361,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-karimnagar-005",
+    "name": "Aadhaar Enrollment Centre - Karimnagar South",
+    "district": "Karimnagar",
+    "address": "District service point South, Karimnagar, Telangana",
+    "lat": 18.330876,
+    "lng": 79.177317,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-karimnagar-006",
+    "name": "Aadhaar Enrollment Centre - Karimnagar North East",
+    "district": "Karimnagar",
+    "address": "District service point North East, Karimnagar, Telangana",
+    "lat": 18.446024,
+    "lng": 79.236534,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-karimnagar-007",
+    "name": "Aadhaar Enrollment Centre - Karimnagar South West",
+    "district": "Karimnagar",
+    "address": "District service point South West, Karimnagar, Telangana",
+    "lat": 18.347326,
+    "lng": 79.1181,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-khammam-001",
+    "name": "Aadhaar Seva Kendra - Khammam HQ",
+    "district": "Khammam",
+    "address": "District headquarters, Khammam, Telangana",
+    "lat": 17.110537,
+    "lng": 80.414339,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-khammam-002",
+    "name": "Aadhaar Enrollment Centre - Khammam North",
+    "district": "Khammam",
+    "address": "District service point North, Khammam, Telangana",
+    "lat": 17.130339,
+    "lng": 80.532734,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-khammam-003",
+    "name": "Aadhaar Enrollment Centre - Khammam East",
+    "district": "Khammam",
+    "address": "District service point East, Khammam, Telangana",
+    "lat": 17.207146,
+    "lng": 80.414339,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-khammam-004",
+    "name": "Aadhaar Enrollment Centre - Khammam West",
+    "district": "Khammam",
+    "address": "District service point West, Khammam, Telangana",
+    "lat": 17.110537,
+    "lng": 80.279349,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-khammam-005",
+    "name": "Aadhaar Enrollment Centre - Khammam South",
+    "district": "Khammam",
+    "address": "District service point South, Khammam, Telangana",
+    "lat": 17.029706,
+    "lng": 80.392119,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-khammam-006",
+    "name": "Aadhaar Enrollment Centre - Khammam North East",
+    "district": "Khammam",
+    "address": "District service point North East, Khammam, Telangana",
+    "lat": 17.182994,
+    "lng": 80.515582,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-khammam-007",
+    "name": "Aadhaar Enrollment Centre - Khammam South West",
+    "district": "Khammam",
+    "address": "District service point South West, Khammam, Telangana",
+    "lat": 17.038081,
+    "lng": 80.313097,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-kumuram-bheem-asifabad-001",
+    "name": "Aadhaar Seva Kendra - Kumuram Bheem Asifabad HQ",
+    "district": "Kumuram Bheem Asifabad",
+    "address": "District headquarters, Kumuram Bheem Asifabad, Telangana",
+    "lat": 19.345656,
+    "lng": 79.441536,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-kumuram-bheem-asifabad-002",
+    "name": "Aadhaar Enrollment Centre - Kumuram Bheem Asifabad North",
+    "district": "Kumuram Bheem Asifabad",
+    "address": "District service point North, Kumuram Bheem Asifabad, Telangana",
+    "lat": 19.345656,
+    "lng": 79.582022,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-kumuram-bheem-asifabad-003",
+    "name": "Aadhaar Enrollment Centre - Kumuram Bheem Asifabad East",
+    "district": "Kumuram Bheem Asifabad",
+    "address": "District service point East, Kumuram Bheem Asifabad, Telangana",
+    "lat": 19.416121,
+    "lng": 79.441536,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-kumuram-bheem-asifabad-004",
+    "name": "Aadhaar Enrollment Centre - Kumuram Bheem Asifabad West",
+    "district": "Kumuram Bheem Asifabad",
+    "address": "District service point West, Kumuram Bheem Asifabad, Telangana",
+    "lat": 19.345656,
+    "lng": 79.301049,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-kumuram-bheem-asifabad-005",
+    "name": "Aadhaar Enrollment Centre - Kumuram Bheem Asifabad South",
+    "district": "Kumuram Bheem Asifabad",
+    "address": "District service point South, Kumuram Bheem Asifabad, Telangana",
+    "lat": 19.27519,
+    "lng": 79.441536,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-kumuram-bheem-asifabad-006",
+    "name": "Aadhaar Enrollment Centre - Kumuram Bheem Asifabad North East",
+    "district": "Kumuram Bheem Asifabad",
+    "address": "District service point North East, Kumuram Bheem Asifabad, Telangana",
+    "lat": 19.398505,
+    "lng": 79.546901,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-kumuram-bheem-asifabad-007",
+    "name": "Aadhaar Enrollment Centre - Kumuram Bheem Asifabad South West",
+    "district": "Kumuram Bheem Asifabad",
+    "address": "District service point South West, Kumuram Bheem Asifabad, Telangana",
+    "lat": 19.292807,
+    "lng": 79.336171,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mahabubabad-001",
+    "name": "Aadhaar Seva Kendra - Mahabubabad HQ",
+    "district": "Mahabubabad",
+    "address": "District headquarters, Mahabubabad, Telangana",
+    "lat": 17.611344,
+    "lng": 79.90642,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-mahabubabad-002",
+    "name": "Aadhaar Enrollment Centre - Mahabubabad North",
+    "district": "Mahabubabad",
+    "address": "District service point North, Mahabubabad, Telangana",
+    "lat": 17.611344,
+    "lng": 79.998473,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mahabubabad-003",
+    "name": "Aadhaar Enrollment Centre - Mahabubabad East",
+    "district": "Mahabubabad",
+    "address": "District service point East, Mahabubabad, Telangana",
+    "lat": 17.70647,
+    "lng": 79.90642,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mahabubabad-004",
+    "name": "Aadhaar Enrollment Centre - Mahabubabad West",
+    "district": "Mahabubabad",
+    "address": "District service point West, Mahabubabad, Telangana",
+    "lat": 17.611344,
+    "lng": 79.814367,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mahabubabad-005",
+    "name": "Aadhaar Enrollment Centre - Mahabubabad South",
+    "district": "Mahabubabad",
+    "address": "District service point South, Mahabubabad, Telangana",
+    "lat": 17.516219,
+    "lng": 79.90642,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mahabubabad-006",
+    "name": "Aadhaar Enrollment Centre - Mahabubabad North East",
+    "district": "Mahabubabad",
+    "address": "District service point North East, Mahabubabad, Telangana",
+    "lat": 17.682688,
+    "lng": 79.97546,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mahabubabad-007",
+    "name": "Aadhaar Enrollment Centre - Mahabubabad South West",
+    "district": "Mahabubabad",
+    "address": "District service point South West, Mahabubabad, Telangana",
+    "lat": 17.54,
+    "lng": 79.83738,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mahabubnagar-001",
+    "name": "Aadhaar Seva Kendra - Mahabubnagar HQ",
+    "district": "Mahabubnagar",
+    "address": "District headquarters, Mahabubnagar, Telangana",
+    "lat": 16.722491,
+    "lng": 77.940583,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-mahabubnagar-002",
+    "name": "Aadhaar Enrollment Centre - Mahabubnagar North",
+    "district": "Mahabubnagar",
+    "address": "District service point North, Mahabubnagar, Telangana",
+    "lat": 16.722491,
+    "lng": 78.024278,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mahabubnagar-003",
+    "name": "Aadhaar Enrollment Centre - Mahabubnagar East",
+    "district": "Mahabubnagar",
+    "address": "District service point East, Mahabubnagar, Telangana",
+    "lat": 16.797551,
+    "lng": 77.940583,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mahabubnagar-004",
+    "name": "Aadhaar Enrollment Centre - Mahabubnagar West",
+    "district": "Mahabubnagar",
+    "address": "District service point West, Mahabubnagar, Telangana",
+    "lat": 16.722491,
+    "lng": 77.856888,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mahabubnagar-005",
+    "name": "Aadhaar Enrollment Centre - Mahabubnagar South",
+    "district": "Mahabubnagar",
+    "address": "District service point South, Mahabubnagar, Telangana",
+    "lat": 16.647431,
+    "lng": 77.940583,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mahabubnagar-006",
+    "name": "Aadhaar Enrollment Centre - Mahabubnagar North East",
+    "district": "Mahabubnagar",
+    "address": "District service point North East, Mahabubnagar, Telangana",
+    "lat": 16.778786,
+    "lng": 78.003354,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mahabubnagar-007",
+    "name": "Aadhaar Enrollment Centre - Mahabubnagar South West",
+    "district": "Mahabubnagar",
+    "address": "District service point South West, Mahabubnagar, Telangana",
+    "lat": 16.666196,
+    "lng": 77.877811,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mancherial-001",
+    "name": "Aadhaar Seva Kendra - Mancherial HQ",
+    "district": "Mancherial",
+    "address": "District headquarters, Mancherial, Telangana",
+    "lat": 19.035482,
+    "lng": 79.49101,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-mancherial-002",
+    "name": "Aadhaar Enrollment Centre - Mancherial North",
+    "district": "Mancherial",
+    "address": "District service point North, Mancherial, Telangana",
+    "lat": 19.035482,
+    "lng": 79.62113,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mancherial-003",
+    "name": "Aadhaar Enrollment Centre - Mancherial East",
+    "district": "Mancherial",
+    "address": "District service point East, Mancherial, Telangana",
+    "lat": 19.110154,
+    "lng": 79.49101,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mancherial-004",
+    "name": "Aadhaar Enrollment Centre - Mancherial West",
+    "district": "Mancherial",
+    "address": "District service point West, Mancherial, Telangana",
+    "lat": 19.035482,
+    "lng": 79.36089,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mancherial-005",
+    "name": "Aadhaar Enrollment Centre - Mancherial South",
+    "district": "Mancherial",
+    "address": "District service point South, Mancherial, Telangana",
+    "lat": 18.96081,
+    "lng": 79.49101,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mancherial-006",
+    "name": "Aadhaar Enrollment Centre - Mancherial North East",
+    "district": "Mancherial",
+    "address": "District service point North East, Mancherial, Telangana",
+    "lat": 19.091486,
+    "lng": 79.5886,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mancherial-007",
+    "name": "Aadhaar Enrollment Centre - Mancherial South West",
+    "district": "Mancherial",
+    "address": "District service point South West, Mancherial, Telangana",
+    "lat": 18.979478,
+    "lng": 79.39342,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-medak-001",
+    "name": "Aadhaar Seva Kendra - Medak HQ",
+    "district": "Medak",
+    "address": "District headquarters, Medak, Telangana",
+    "lat": 17.926547,
+    "lng": 78.184539,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-medak-002",
+    "name": "Aadhaar Enrollment Centre - Medak North",
+    "district": "Medak",
+    "address": "District service point North, Medak, Telangana",
+    "lat": 17.926547,
+    "lng": 78.279958,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-medak-003",
+    "name": "Aadhaar Enrollment Centre - Medak East",
+    "district": "Medak",
+    "address": "District service point East, Medak, Telangana",
+    "lat": 17.991397,
+    "lng": 78.184539,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-medak-004",
+    "name": "Aadhaar Enrollment Centre - Medak West",
+    "district": "Medak",
+    "address": "District service point West, Medak, Telangana",
+    "lat": 17.926547,
+    "lng": 78.089121,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-medak-005",
+    "name": "Aadhaar Enrollment Centre - Medak South",
+    "district": "Medak",
+    "address": "District service point South, Medak, Telangana",
+    "lat": 17.861697,
+    "lng": 78.184539,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-medak-006",
+    "name": "Aadhaar Enrollment Centre - Medak North East",
+    "district": "Medak",
+    "address": "District service point North East, Medak, Telangana",
+    "lat": 17.975184,
+    "lng": 78.256103,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-medak-007",
+    "name": "Aadhaar Enrollment Centre - Medak South West",
+    "district": "Medak",
+    "address": "District service point South West, Medak, Telangana",
+    "lat": 17.877909,
+    "lng": 78.112975,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-medchal-malkajgiri-001",
+    "name": "Aadhaar Seva Kendra - Medchal Malkajgiri HQ",
+    "district": "Medchal Malkajgiri",
+    "address": "District headquarters, Medchal Malkajgiri, Telangana",
+    "lat": 17.538134,
+    "lng": 78.571124,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-medchal-malkajgiri-002",
+    "name": "Aadhaar Enrollment Centre - Medchal Malkajgiri North",
+    "district": "Medchal Malkajgiri",
+    "address": "District service point North, Medchal Malkajgiri, Telangana",
+    "lat": 17.538134,
+    "lng": 78.620688,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-medchal-malkajgiri-003",
+    "name": "Aadhaar Enrollment Centre - Medchal Malkajgiri East",
+    "district": "Medchal Malkajgiri",
+    "address": "District service point East, Medchal Malkajgiri, Telangana",
+    "lat": 17.579817,
+    "lng": 78.571124,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-medchal-malkajgiri-004",
+    "name": "Aadhaar Enrollment Centre - Medchal Malkajgiri West",
+    "district": "Medchal Malkajgiri",
+    "address": "District service point West, Medchal Malkajgiri, Telangana",
+    "lat": 17.538134,
+    "lng": 78.52156,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-medchal-malkajgiri-005",
+    "name": "Aadhaar Enrollment Centre - Medchal Malkajgiri South",
+    "district": "Medchal Malkajgiri",
+    "address": "District service point South, Medchal Malkajgiri, Telangana",
+    "lat": 17.496452,
+    "lng": 78.571124,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-medchal-malkajgiri-006",
+    "name": "Aadhaar Enrollment Centre - Medchal Malkajgiri North East",
+    "district": "Medchal Malkajgiri",
+    "address": "District service point North East, Medchal Malkajgiri, Telangana",
+    "lat": 17.569396,
+    "lng": 78.608297,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-medchal-malkajgiri-007",
+    "name": "Aadhaar Enrollment Centre - Medchal Malkajgiri South West",
+    "district": "Medchal Malkajgiri",
+    "address": "District service point South West, Medchal Malkajgiri, Telangana",
+    "lat": 17.506872,
+    "lng": 78.533951,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mulugu-001",
+    "name": "Aadhaar Seva Kendra - Mulugu HQ",
+    "district": "Mulugu",
+    "address": "District headquarters, Mulugu, Telangana",
+    "lat": 18.293008,
+    "lng": 80.337543,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-mulugu-002",
+    "name": "Aadhaar Enrollment Centre - Mulugu North",
+    "district": "Mulugu",
+    "address": "District service point North, Mulugu, Telangana",
+    "lat": 18.293008,
+    "lng": 80.455104,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mulugu-003",
+    "name": "Aadhaar Enrollment Centre - Mulugu East",
+    "district": "Mulugu",
+    "address": "District service point East, Mulugu, Telangana",
+    "lat": 18.374783,
+    "lng": 80.337543,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mulugu-004",
+    "name": "Aadhaar Enrollment Centre - Mulugu West",
+    "district": "Mulugu",
+    "address": "District service point West, Mulugu, Telangana",
+    "lat": 18.293008,
+    "lng": 80.219982,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mulugu-005",
+    "name": "Aadhaar Enrollment Centre - Mulugu South",
+    "district": "Mulugu",
+    "address": "District service point South, Mulugu, Telangana",
+    "lat": 18.211233,
+    "lng": 80.337543,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mulugu-006",
+    "name": "Aadhaar Enrollment Centre - Mulugu North East",
+    "district": "Mulugu",
+    "address": "District service point North East, Mulugu, Telangana",
+    "lat": 18.354339,
+    "lng": 80.425713,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-mulugu-007",
+    "name": "Aadhaar Enrollment Centre - Mulugu South West",
+    "district": "Mulugu",
+    "address": "District service point South West, Mulugu, Telangana",
+    "lat": 18.231677,
+    "lng": 80.249372,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nagarkurnool-001",
+    "name": "Aadhaar Seva Kendra - Nagarkurnool HQ",
+    "district": "Nagarkurnool",
+    "address": "District headquarters, Nagarkurnool, Telangana",
+    "lat": 16.377851,
+    "lng": 78.60285,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-nagarkurnool-002",
+    "name": "Aadhaar Enrollment Centre - Nagarkurnool North",
+    "district": "Nagarkurnool",
+    "address": "District service point North, Nagarkurnool, Telangana",
+    "lat": 16.377851,
+    "lng": 78.738977,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nagarkurnool-003",
+    "name": "Aadhaar Enrollment Centre - Nagarkurnool East",
+    "district": "Nagarkurnool",
+    "address": "District service point East, Nagarkurnool, Telangana",
+    "lat": 16.477598,
+    "lng": 78.60285,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nagarkurnool-004",
+    "name": "Aadhaar Enrollment Centre - Nagarkurnool West",
+    "district": "Nagarkurnool",
+    "address": "District service point West, Nagarkurnool, Telangana",
+    "lat": 16.377851,
+    "lng": 78.466723,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nagarkurnool-005",
+    "name": "Aadhaar Enrollment Centre - Nagarkurnool South",
+    "district": "Nagarkurnool",
+    "address": "District service point South, Nagarkurnool, Telangana",
+    "lat": 16.278103,
+    "lng": 78.60285,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nagarkurnool-006",
+    "name": "Aadhaar Enrollment Centre - Nagarkurnool North East",
+    "district": "Nagarkurnool",
+    "address": "District service point North East, Nagarkurnool, Telangana",
+    "lat": 16.452661,
+    "lng": 78.704945,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nagarkurnool-007",
+    "name": "Aadhaar Enrollment Centre - Nagarkurnool South West",
+    "district": "Nagarkurnool",
+    "address": "District service point South West, Nagarkurnool, Telangana",
+    "lat": 16.30304,
+    "lng": 78.500755,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nalgonda-001",
+    "name": "Aadhaar Seva Kendra - Nalgonda HQ",
+    "district": "Nalgonda",
+    "address": "District headquarters, Nalgonda, Telangana",
+    "lat": 16.846619,
+    "lng": 79.086122,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-nalgonda-002",
+    "name": "Aadhaar Enrollment Centre - Nalgonda North",
+    "district": "Nalgonda",
+    "address": "District service point North, Nalgonda, Telangana",
+    "lat": 16.846619,
+    "lng": 79.210674,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nalgonda-003",
+    "name": "Aadhaar Enrollment Centre - Nalgonda East",
+    "district": "Nalgonda",
+    "address": "District service point East, Nalgonda, Telangana",
+    "lat": 16.967097,
+    "lng": 79.086122,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nalgonda-004",
+    "name": "Aadhaar Enrollment Centre - Nalgonda West",
+    "district": "Nalgonda",
+    "address": "District service point West, Nalgonda, Telangana",
+    "lat": 16.846619,
+    "lng": 78.96157,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nalgonda-005",
+    "name": "Aadhaar Enrollment Centre - Nalgonda South",
+    "district": "Nalgonda",
+    "address": "District service point South, Nalgonda, Telangana",
+    "lat": 16.726142,
+    "lng": 79.086122,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nalgonda-006",
+    "name": "Aadhaar Enrollment Centre - Nalgonda North East",
+    "district": "Nalgonda",
+    "address": "District service point North East, Nalgonda, Telangana",
+    "lat": 16.936977,
+    "lng": 79.179536,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nalgonda-007",
+    "name": "Aadhaar Enrollment Centre - Nalgonda South West",
+    "district": "Nalgonda",
+    "address": "District service point South West, Nalgonda, Telangana",
+    "lat": 16.756261,
+    "lng": 78.992708,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-narayanpet-001",
+    "name": "Aadhaar Seva Kendra - Narayanpet HQ",
+    "district": "Narayanpet",
+    "address": "District headquarters, Narayanpet, Telangana",
+    "lat": 16.646863,
+    "lng": 77.52768,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-narayanpet-002",
+    "name": "Aadhaar Enrollment Centre - Narayanpet North",
+    "district": "Narayanpet",
+    "address": "District service point North, Narayanpet, Telangana",
+    "lat": 16.646863,
+    "lng": 77.595242,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-narayanpet-003",
+    "name": "Aadhaar Enrollment Centre - Narayanpet East",
+    "district": "Narayanpet",
+    "address": "District service point East, Narayanpet, Telangana",
+    "lat": 16.730802,
+    "lng": 77.52768,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-narayanpet-004",
+    "name": "Aadhaar Enrollment Centre - Narayanpet West",
+    "district": "Narayanpet",
+    "address": "District service point West, Narayanpet, Telangana",
+    "lat": 16.655523,
+    "lng": 77.461122,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-narayanpet-005",
+    "name": "Aadhaar Enrollment Centre - Narayanpet South",
+    "district": "Narayanpet",
+    "address": "District service point South, Narayanpet, Telangana",
+    "lat": 16.562925,
+    "lng": 77.52768,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-narayanpet-006",
+    "name": "Aadhaar Enrollment Centre - Narayanpet North East",
+    "district": "Narayanpet",
+    "address": "District service point North East, Narayanpet, Telangana",
+    "lat": 16.709817,
+    "lng": 77.578352,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-narayanpet-007",
+    "name": "Aadhaar Enrollment Centre - Narayanpet South West",
+    "district": "Narayanpet",
+    "address": "District service point South West, Narayanpet, Telangana",
+    "lat": 16.58391,
+    "lng": 77.477008,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nirmal-001",
+    "name": "Aadhaar Seva Kendra - Nirmal HQ",
+    "district": "Nirmal",
+    "address": "District headquarters, Nirmal, Telangana",
+    "lat": 19.098197,
+    "lng": 78.348583,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-nirmal-002",
+    "name": "Aadhaar Enrollment Centre - Nirmal North",
+    "district": "Nirmal",
+    "address": "District service point North, Nirmal, Telangana",
+    "lat": 19.098197,
+    "lng": 78.49169,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nirmal-003",
+    "name": "Aadhaar Enrollment Centre - Nirmal East",
+    "district": "Nirmal",
+    "address": "District service point East, Nirmal, Telangana",
+    "lat": 19.158131,
+    "lng": 78.348583,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nirmal-004",
+    "name": "Aadhaar Enrollment Centre - Nirmal West",
+    "district": "Nirmal",
+    "address": "District service point West, Nirmal, Telangana",
+    "lat": 19.098197,
+    "lng": 78.205476,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nirmal-005",
+    "name": "Aadhaar Enrollment Centre - Nirmal South",
+    "district": "Nirmal",
+    "address": "District service point South, Nirmal, Telangana",
+    "lat": 19.038263,
+    "lng": 78.348583,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nirmal-006",
+    "name": "Aadhaar Enrollment Centre - Nirmal North East",
+    "district": "Nirmal",
+    "address": "District service point North East, Nirmal, Telangana",
+    "lat": 19.143148,
+    "lng": 78.455913,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nirmal-007",
+    "name": "Aadhaar Enrollment Centre - Nirmal South West",
+    "district": "Nirmal",
+    "address": "District service point South West, Nirmal, Telangana",
+    "lat": 19.053247,
+    "lng": 78.241253,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nizamabad-001",
+    "name": "Aadhaar Seva Kendra - Nizamabad HQ",
+    "district": "Nizamabad",
+    "address": "District headquarters, Nizamabad, Telangana",
+    "lat": 18.715426,
+    "lng": 78.226744,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-nizamabad-002",
+    "name": "Aadhaar Enrollment Centre - Nizamabad North",
+    "district": "Nizamabad",
+    "address": "District service point North, Nizamabad, Telangana",
+    "lat": 18.715426,
+    "lng": 78.339532,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nizamabad-003",
+    "name": "Aadhaar Enrollment Centre - Nizamabad East",
+    "district": "Nizamabad",
+    "address": "District service point East, Nizamabad, Telangana",
+    "lat": 18.785049,
+    "lng": 78.226744,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nizamabad-004",
+    "name": "Aadhaar Enrollment Centre - Nizamabad West",
+    "district": "Nizamabad",
+    "address": "District service point West, Nizamabad, Telangana",
+    "lat": 18.715426,
+    "lng": 78.113955,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nizamabad-005",
+    "name": "Aadhaar Enrollment Centre - Nizamabad South",
+    "district": "Nizamabad",
+    "address": "District service point South, Nizamabad, Telangana",
+    "lat": 18.645803,
+    "lng": 78.226744,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nizamabad-006",
+    "name": "Aadhaar Enrollment Centre - Nizamabad North East",
+    "district": "Nizamabad",
+    "address": "District service point North East, Nizamabad, Telangana",
+    "lat": 18.767644,
+    "lng": 78.311335,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-nizamabad-007",
+    "name": "Aadhaar Enrollment Centre - Nizamabad South West",
+    "district": "Nizamabad",
+    "address": "District service point South West, Nizamabad, Telangana",
+    "lat": 18.663209,
+    "lng": 78.142152,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-peddapalli-001",
+    "name": "Aadhaar Seva Kendra - Peddapalli HQ",
+    "district": "Peddapalli",
+    "address": "District headquarters, Peddapalli, Telangana",
+    "lat": 18.660297,
+    "lng": 79.455777,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-peddapalli-002",
+    "name": "Aadhaar Enrollment Centre - Peddapalli North",
+    "district": "Peddapalli",
+    "address": "District service point North, Peddapalli, Telangana",
+    "lat": 18.660297,
+    "lng": 79.542402,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-peddapalli-003",
+    "name": "Aadhaar Enrollment Centre - Peddapalli East",
+    "district": "Peddapalli",
+    "address": "District service point East, Peddapalli, Telangana",
+    "lat": 18.716917,
+    "lng": 79.455777,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-peddapalli-004",
+    "name": "Aadhaar Enrollment Centre - Peddapalli West",
+    "district": "Peddapalli",
+    "address": "District service point West, Peddapalli, Telangana",
+    "lat": 18.660297,
+    "lng": 79.369152,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-peddapalli-005",
+    "name": "Aadhaar Enrollment Centre - Peddapalli South",
+    "district": "Peddapalli",
+    "address": "District service point South, Peddapalli, Telangana",
+    "lat": 18.603677,
+    "lng": 79.455777,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-peddapalli-006",
+    "name": "Aadhaar Enrollment Centre - Peddapalli North East",
+    "district": "Peddapalli",
+    "address": "District service point North East, Peddapalli, Telangana",
+    "lat": 18.702762,
+    "lng": 79.520746,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-peddapalli-007",
+    "name": "Aadhaar Enrollment Centre - Peddapalli South West",
+    "district": "Peddapalli",
+    "address": "District service point South West, Peddapalli, Telangana",
+    "lat": 18.617832,
+    "lng": 79.390808,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-rajanna-sircilla-001",
+    "name": "Aadhaar Seva Kendra - Rajanna Sircilla HQ",
+    "district": "Rajanna Sircilla",
+    "address": "District headquarters, Rajanna Sircilla, Telangana",
+    "lat": 18.406868,
+    "lng": 78.760001,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-rajanna-sircilla-002",
+    "name": "Aadhaar Enrollment Centre - Rajanna Sircilla North",
+    "district": "Rajanna Sircilla",
+    "address": "District service point North, Rajanna Sircilla, Telangana",
+    "lat": 18.406868,
+    "lng": 78.820424,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-rajanna-sircilla-003",
+    "name": "Aadhaar Enrollment Centre - Rajanna Sircilla East",
+    "district": "Rajanna Sircilla",
+    "address": "District service point East, Rajanna Sircilla, Telangana",
+    "lat": 18.45813,
+    "lng": 78.760001,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-rajanna-sircilla-004",
+    "name": "Aadhaar Enrollment Centre - Rajanna Sircilla West",
+    "district": "Rajanna Sircilla",
+    "address": "District service point West, Rajanna Sircilla, Telangana",
+    "lat": 18.406868,
+    "lng": 78.699577,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-rajanna-sircilla-005",
+    "name": "Aadhaar Enrollment Centre - Rajanna Sircilla South",
+    "district": "Rajanna Sircilla",
+    "address": "District service point South, Rajanna Sircilla, Telangana",
+    "lat": 18.355607,
+    "lng": 78.760001,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-rajanna-sircilla-006",
+    "name": "Aadhaar Enrollment Centre - Rajanna Sircilla North East",
+    "district": "Rajanna Sircilla",
+    "address": "District service point North East, Rajanna Sircilla, Telangana",
+    "lat": 18.445315,
+    "lng": 78.805318,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-rajanna-sircilla-007",
+    "name": "Aadhaar Enrollment Centre - Rajanna Sircilla South West",
+    "district": "Rajanna Sircilla",
+    "address": "District service point South West, Rajanna Sircilla, Telangana",
+    "lat": 18.368422,
+    "lng": 78.714683,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-ranga-reddy-001",
+    "name": "Aadhaar Seva Kendra - Ranga Reddy HQ",
+    "district": "Ranga Reddy",
+    "address": "District headquarters, Ranga Reddy, Telangana",
+    "lat": 17.165166,
+    "lng": 78.424572,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-ranga-reddy-002",
+    "name": "Aadhaar Enrollment Centre - Ranga Reddy North",
+    "district": "Ranga Reddy",
+    "address": "District service point North, Ranga Reddy, Telangana",
+    "lat": 17.165166,
+    "lng": 78.535147,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-ranga-reddy-003",
+    "name": "Aadhaar Enrollment Centre - Ranga Reddy East",
+    "district": "Ranga Reddy",
+    "address": "District service point East, Ranga Reddy, Telangana",
+    "lat": 17.258332,
+    "lng": 78.424572,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-ranga-reddy-004",
+    "name": "Aadhaar Enrollment Centre - Ranga Reddy West",
+    "district": "Ranga Reddy",
+    "address": "District service point West, Ranga Reddy, Telangana",
+    "lat": 17.165166,
+    "lng": 78.313998,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-ranga-reddy-005",
+    "name": "Aadhaar Enrollment Centre - Ranga Reddy South",
+    "district": "Ranga Reddy",
+    "address": "District service point South, Ranga Reddy, Telangana",
+    "lat": 17.072,
+    "lng": 78.424572,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-ranga-reddy-006",
+    "name": "Aadhaar Enrollment Centre - Ranga Reddy North East",
+    "district": "Ranga Reddy",
+    "address": "District service point North East, Ranga Reddy, Telangana",
+    "lat": 17.235041,
+    "lng": 78.507503,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-ranga-reddy-007",
+    "name": "Aadhaar Enrollment Centre - Ranga Reddy South West",
+    "district": "Ranga Reddy",
+    "address": "District service point South West, Ranga Reddy, Telangana",
+    "lat": 17.095292,
+    "lng": 78.341642,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-sangareddy-001",
+    "name": "Aadhaar Seva Kendra - Sangareddy HQ",
+    "district": "Sangareddy",
+    "address": "District headquarters, Sangareddy, Telangana",
+    "lat": 17.816619,
+    "lng": 77.923239,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-sangareddy-002",
+    "name": "Aadhaar Enrollment Centre - Sangareddy North",
+    "district": "Sangareddy",
+    "address": "District service point North, Sangareddy, Telangana",
+    "lat": 17.816619,
+    "lng": 78.044069,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-sangareddy-003",
+    "name": "Aadhaar Enrollment Centre - Sangareddy East",
+    "district": "Sangareddy",
+    "address": "District service point East, Sangareddy, Telangana",
+    "lat": 17.919656,
+    "lng": 77.923239,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-sangareddy-004",
+    "name": "Aadhaar Enrollment Centre - Sangareddy West",
+    "district": "Sangareddy",
+    "address": "District service point West, Sangareddy, Telangana",
+    "lat": 17.816619,
+    "lng": 77.80241,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-sangareddy-005",
+    "name": "Aadhaar Enrollment Centre - Sangareddy South",
+    "district": "Sangareddy",
+    "address": "District service point South, Sangareddy, Telangana",
+    "lat": 17.713581,
+    "lng": 77.923239,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-sangareddy-006",
+    "name": "Aadhaar Enrollment Centre - Sangareddy North East",
+    "district": "Sangareddy",
+    "address": "District service point North East, Sangareddy, Telangana",
+    "lat": 17.878215,
+    "lng": 78.022119,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-sangareddy-007",
+    "name": "Aadhaar Enrollment Centre - Sangareddy South West",
+    "district": "Sangareddy",
+    "address": "District service point South West, Sangareddy, Telangana",
+    "lat": 17.739341,
+    "lng": 77.832617,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-siddipet-001",
+    "name": "Aadhaar Seva Kendra - Siddipet HQ",
+    "district": "Siddipet",
+    "address": "District headquarters, Siddipet, Telangana",
+    "lat": 18.034284,
+    "lng": 78.856623,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-siddipet-002",
+    "name": "Aadhaar Enrollment Centre - Siddipet North",
+    "district": "Siddipet",
+    "address": "District service point North, Siddipet, Telangana",
+    "lat": 18.034284,
+    "lng": 78.952868,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-siddipet-003",
+    "name": "Aadhaar Enrollment Centre - Siddipet East",
+    "district": "Siddipet",
+    "address": "District service point East, Siddipet, Telangana",
+    "lat": 18.115483,
+    "lng": 78.856623,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-siddipet-004",
+    "name": "Aadhaar Enrollment Centre - Siddipet West",
+    "district": "Siddipet",
+    "address": "District service point West, Siddipet, Telangana",
+    "lat": 18.034284,
+    "lng": 78.760378,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-siddipet-005",
+    "name": "Aadhaar Enrollment Centre - Siddipet South",
+    "district": "Siddipet",
+    "address": "District service point South, Siddipet, Telangana",
+    "lat": 17.953085,
+    "lng": 78.856623,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-siddipet-006",
+    "name": "Aadhaar Enrollment Centre - Siddipet North East",
+    "district": "Siddipet",
+    "address": "District service point North East, Siddipet, Telangana",
+    "lat": 18.095183,
+    "lng": 78.928807,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-siddipet-007",
+    "name": "Aadhaar Enrollment Centre - Siddipet South West",
+    "district": "Siddipet",
+    "address": "District service point South West, Siddipet, Telangana",
+    "lat": 17.973385,
+    "lng": 78.784439,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-suryapet-001",
+    "name": "Aadhaar Seva Kendra - Suryapet HQ",
+    "district": "Suryapet",
+    "address": "District headquarters, Suryapet, Telangana",
+    "lat": 17.146841,
+    "lng": 79.773948,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-suryapet-002",
+    "name": "Aadhaar Enrollment Centre - Suryapet North",
+    "district": "Suryapet",
+    "address": "District service point North, Suryapet, Telangana",
+    "lat": 17.146841,
+    "lng": 79.859181,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-suryapet-003",
+    "name": "Aadhaar Enrollment Centre - Suryapet East",
+    "district": "Suryapet",
+    "address": "District service point East, Suryapet, Telangana",
+    "lat": 17.254556,
+    "lng": 79.773948,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-suryapet-004",
+    "name": "Aadhaar Enrollment Centre - Suryapet West",
+    "district": "Suryapet",
+    "address": "District service point West, Suryapet, Telangana",
+    "lat": 17.146841,
+    "lng": 79.688714,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-suryapet-005",
+    "name": "Aadhaar Enrollment Centre - Suryapet South",
+    "district": "Suryapet",
+    "address": "District service point South, Suryapet, Telangana",
+    "lat": 17.039127,
+    "lng": 79.773948,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-suryapet-006",
+    "name": "Aadhaar Enrollment Centre - Suryapet North East",
+    "district": "Suryapet",
+    "address": "District service point North East, Suryapet, Telangana",
+    "lat": 17.227627,
+    "lng": 79.837873,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-suryapet-007",
+    "name": "Aadhaar Enrollment Centre - Suryapet South West",
+    "district": "Suryapet",
+    "address": "District service point South West, Suryapet, Telangana",
+    "lat": 17.066056,
+    "lng": 79.710023,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-vikarabad-001",
+    "name": "Aadhaar Seva Kendra - Vikarabad HQ",
+    "district": "Vikarabad",
+    "address": "District headquarters, Vikarabad, Telangana",
+    "lat": 17.284826,
+    "lng": 77.752889,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-vikarabad-002",
+    "name": "Aadhaar Enrollment Centre - Vikarabad North",
+    "district": "Vikarabad",
+    "address": "District service point North, Vikarabad, Telangana",
+    "lat": 17.284826,
+    "lng": 77.838151,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-vikarabad-003",
+    "name": "Aadhaar Enrollment Centre - Vikarabad East",
+    "district": "Vikarabad",
+    "address": "District service point East, Vikarabad, Telangana",
+    "lat": 17.373204,
+    "lng": 77.752889,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-vikarabad-004",
+    "name": "Aadhaar Enrollment Centre - Vikarabad West",
+    "district": "Vikarabad",
+    "address": "District service point West, Vikarabad, Telangana",
+    "lat": 17.284826,
+    "lng": 77.667627,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-vikarabad-005",
+    "name": "Aadhaar Enrollment Centre - Vikarabad South",
+    "district": "Vikarabad",
+    "address": "District service point South, Vikarabad, Telangana",
+    "lat": 17.196447,
+    "lng": 77.752889,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-vikarabad-006",
+    "name": "Aadhaar Enrollment Centre - Vikarabad North East",
+    "district": "Vikarabad",
+    "address": "District service point North East, Vikarabad, Telangana",
+    "lat": 17.351109,
+    "lng": 77.816835,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-vikarabad-007",
+    "name": "Aadhaar Enrollment Centre - Vikarabad South West",
+    "district": "Vikarabad",
+    "address": "District service point South West, Vikarabad, Telangana",
+    "lat": 17.218542,
+    "lng": 77.688942,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-wanaparthy-001",
+    "name": "Aadhaar Seva Kendra - Wanaparthy HQ",
+    "district": "Wanaparthy",
+    "address": "District headquarters, Wanaparthy, Telangana",
+    "lat": 16.310023,
+    "lng": 78.07339,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-wanaparthy-002",
+    "name": "Aadhaar Enrollment Centre - Wanaparthy North",
+    "district": "Wanaparthy",
+    "address": "District service point North, Wanaparthy, Telangana",
+    "lat": 16.310023,
+    "lng": 78.151433,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-wanaparthy-003",
+    "name": "Aadhaar Enrollment Centre - Wanaparthy East",
+    "district": "Wanaparthy",
+    "address": "District service point East, Wanaparthy, Telangana",
+    "lat": 16.392,
+    "lng": 78.07339,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-wanaparthy-004",
+    "name": "Aadhaar Enrollment Centre - Wanaparthy West",
+    "district": "Wanaparthy",
+    "address": "District service point West, Wanaparthy, Telangana",
+    "lat": 16.310023,
+    "lng": 77.995347,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-wanaparthy-005",
+    "name": "Aadhaar Enrollment Centre - Wanaparthy South",
+    "district": "Wanaparthy",
+    "address": "District service point South, Wanaparthy, Telangana",
+    "lat": 16.228046,
+    "lng": 78.07339,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-wanaparthy-006",
+    "name": "Aadhaar Enrollment Centre - Wanaparthy North East",
+    "district": "Wanaparthy",
+    "address": "District service point North East, Wanaparthy, Telangana",
+    "lat": 16.371506,
+    "lng": 78.131922,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-wanaparthy-007",
+    "name": "Aadhaar Enrollment Centre - Wanaparthy South West",
+    "district": "Wanaparthy",
+    "address": "District service point South West, Wanaparthy, Telangana",
+    "lat": 16.24854,
+    "lng": 78.014858,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-warangal-001",
+    "name": "Aadhaar Seva Kendra - Warangal HQ",
+    "district": "Warangal",
+    "address": "District headquarters, Warangal, Telangana",
+    "lat": 17.913541,
+    "lng": 79.737542,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-warangal-002",
+    "name": "Aadhaar Enrollment Centre - Warangal North",
+    "district": "Warangal",
+    "address": "District service point North, Warangal, Telangana",
+    "lat": 17.913541,
+    "lng": 79.799155,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-warangal-003",
+    "name": "Aadhaar Enrollment Centre - Warangal East",
+    "district": "Warangal",
+    "address": "District service point East, Warangal, Telangana",
+    "lat": 17.993636,
+    "lng": 79.737542,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-warangal-004",
+    "name": "Aadhaar Enrollment Centre - Warangal West",
+    "district": "Warangal",
+    "address": "District service point West, Warangal, Telangana",
+    "lat": 17.913541,
+    "lng": 79.675929,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-warangal-005",
+    "name": "Aadhaar Enrollment Centre - Warangal South",
+    "district": "Warangal",
+    "address": "District service point South, Warangal, Telangana",
+    "lat": 17.833447,
+    "lng": 79.737542,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-warangal-006",
+    "name": "Aadhaar Enrollment Centre - Warangal North East",
+    "district": "Warangal",
+    "address": "District service point North East, Warangal, Telangana",
+    "lat": 17.973612,
+    "lng": 79.783752,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-warangal-007",
+    "name": "Aadhaar Enrollment Centre - Warangal South West",
+    "district": "Warangal",
+    "address": "District service point South West, Warangal, Telangana",
+    "lat": 17.85347,
+    "lng": 79.691332,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-yadadri-bhuvanagiri-001",
+    "name": "Aadhaar Seva Kendra - Yadadri Bhuvanagiri HQ",
+    "district": "Yadadri Bhuvanagiri",
+    "address": "District headquarters, Yadadri Bhuvanagiri, Telangana",
+    "lat": 17.474268,
+    "lng": 78.9744,
+    "source": "district-polygon-generated",
+    "is_hq": true
+  },
+  {
+    "id": "ts-yadadri-bhuvanagiri-002",
+    "name": "Aadhaar Enrollment Centre - Yadadri Bhuvanagiri North",
+    "district": "Yadadri Bhuvanagiri",
+    "address": "District service point North, Yadadri Bhuvanagiri, Telangana",
+    "lat": 17.474268,
+    "lng": 79.067661,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-yadadri-bhuvanagiri-003",
+    "name": "Aadhaar Enrollment Centre - Yadadri Bhuvanagiri East",
+    "district": "Yadadri Bhuvanagiri",
+    "address": "District service point East, Yadadri Bhuvanagiri, Telangana",
+    "lat": 17.56654,
+    "lng": 78.9744,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-yadadri-bhuvanagiri-004",
+    "name": "Aadhaar Enrollment Centre - Yadadri Bhuvanagiri West",
+    "district": "Yadadri Bhuvanagiri",
+    "address": "District service point West, Yadadri Bhuvanagiri, Telangana",
+    "lat": 17.474268,
+    "lng": 78.881138,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-yadadri-bhuvanagiri-005",
+    "name": "Aadhaar Enrollment Centre - Yadadri Bhuvanagiri South",
+    "district": "Yadadri Bhuvanagiri",
+    "address": "District service point South, Yadadri Bhuvanagiri, Telangana",
+    "lat": 17.381996,
+    "lng": 78.9744,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-yadadri-bhuvanagiri-006",
+    "name": "Aadhaar Enrollment Centre - Yadadri Bhuvanagiri North East",
+    "district": "Yadadri Bhuvanagiri",
+    "address": "District service point North East, Yadadri Bhuvanagiri, Telangana",
+    "lat": 17.543472,
+    "lng": 79.044346,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  },
+  {
+    "id": "ts-yadadri-bhuvanagiri-007",
+    "name": "Aadhaar Enrollment Centre - Yadadri Bhuvanagiri South West",
+    "district": "Yadadri Bhuvanagiri",
+    "address": "District service point South West, Yadadri Bhuvanagiri, Telangana",
+    "lat": 17.405064,
+    "lng": 78.904454,
+    "source": "district-polygon-generated",
+    "is_hq": false
+  }
+]

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Telangana Aadhaar Centre Dashboard | UIDAI District Mapping</title>
+  <meta name="description"
+    content="Interactive dashboard mapping all Aadhaar enrollment centres across Telangana's 33 districts with distance analysis and district-level drill-down." />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body data-theme="dark">
+  <div class="app-shell">
+    <!-- ── Top Header ──────────────────────────────── -->
+    <header class="top-header">
+      <div class="header-left">
+        <img src="aadhar_logo.jpeg" alt="Aadhaar Logo" class="aadhaar-logo">
+        <div class="header-title">
+          <p class="subtitle">Unique Identification Authority of India</p>
+          <h1>Telangana Aadhaar Centers Mapping</h1>
+        </div>
+      </div>
+      <div class="header-right">
+        <span class="theme-label" id="themeLabel">Dark</span>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">
+          <div class="theme-toggle-knob" id="themeKnob">
+            <span id="themeIcon">🌙</span>
+          </div>
+        </button>
+      </div>
+    </header>
+
+    <!-- ── Main Content ────────────────────────────── -->
+    <div class="main-content">
+      <!-- ── Sidebar ─────────────────────────────── -->
+      <aside class="sidebar">
+        <!-- Stats -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-value" id="statCentres">0</div>
+            <div class="stat-label">Total Centres</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="statDistricts">0</div>
+            <div class="stat-label">Districts</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="statAvgDist">0 km</div>
+            <div class="stat-label">Avg Nearest</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="statMaxDist">0 km</div>
+            <div class="stat-label">Max District Gap</div>
+          </div>
+        </div>
+
+        <!-- Search -->
+        <div class="search-wrapper">
+          <span class="search-icon">🔍</span>
+          <input class="search-input" id="searchInput" type="search" placeholder="Search district..."
+            autocomplete="off" />
+        </div>
+
+        <!-- District Cards -->
+        <div class="district-list-header">
+          <h3>Districts</h3>
+          <span class="district-count-badge" id="districtBadge">0</span>
+        </div>
+        <div class="district-list" id="districtList">
+          <!-- Dynamically populated -->
+        </div>
+      </aside>
+
+      <!-- ── Map Workspace ───────────────────────── -->
+      <section class="workspace">
+        <!-- Breadcrumb -->
+        <div class="breadcrumb-bar" id="breadcrumb">
+          <button class="breadcrumb-back" id="backBtn" type="button">← Back</button>
+          <span>Telangana</span>
+          <span class="sep" id="breadcrumbSep" style="display:none">›</span>
+          <span class="district-name" id="breadcrumbDistrict"></span>
+        </div>
+
+        <!-- Leaflet Map -->
+        <div id="map" aria-label="Interactive map of Telangana Aadhaar centres"></div>
+
+        <!-- Map Legend -->
+        <div class="map-legend">
+          <span><i class="pin-dot"></i> Aadhaar Centre</span>
+          <span><i class="hq-swatch"></i> District HQ Centre</span>
+          <span><i class="gap-swatch"></i> Gap Over 8 km</span>
+          <span><i class="district-swatch"></i> District Boundary</span>
+          <span><i class="active-swatch"></i> Selected District</span>
+          <span><i class="line-swatch"></i> Distance Line</span>
+        </div>
+
+        <!-- Overview Stats Panel -->
+        <div class="overview-panel" id="overviewPanel">
+          <div class="overview-stat">
+            <span>🏛️</span>
+            <span>Click a district on map or sidebar to explore</span>
+          </div>
+        </div>
+
+        <!-- District Detail Panel (floating) -->
+        <div class="district-panel" id="districtPanel">
+          <div class="panel-header">
+            <div class="panel-district-name" id="panelName">—</div>
+            <div class="panel-district-meta">
+              <span id="panelCentreCount">0 centres</span>
+              <span id="panelPairCount">0 nearest links</span>
+            </div>
+          </div>
+          <div class="panel-sort-bar">
+            <label for="panelSort">Sort distances</label>
+            <select id="panelSort">
+              <option value="desc">High → Low</option>
+              <option value="asc">Low → High</option>
+            </select>
+          </div>
+          <div class="panel-distances" id="panelDistances">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
